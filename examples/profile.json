@@ -1,0 +1,7 @@
+{
+  "statement": "가상 프로젝트에서 SQL로 주간 주문 데이터를 집계했습니다. 대시보드를 운영한 경험은 없습니다.",
+  "evidence": [
+    {"requirement_id": "sql", "assessment": "MET", "quote": "SQL로 주간 주문 데이터를 집계했습니다."},
+    {"requirement_id": "dashboard", "assessment": "NOT_MET", "quote": "대시보드를 운영한 경험은 없습니다."}
+  ]
+}

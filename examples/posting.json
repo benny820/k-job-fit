@@ -1,0 +1,9 @@
+{
+  "title": "[가상] 모형마을 데이터 분석가",
+  "posting_text": "필수: SQL로 데이터 집계 경험이 있어야 합니다. Python 업무 경험 1년 이상이 필요합니다. 우대: 대시보드 운영 경험이 있으면 좋습니다.",
+  "requirements": [
+    {"id": "sql", "label": "SQL 집계", "kind": "required", "quote": "SQL로 데이터 집계 경험이 있어야 합니다."},
+    {"id": "python", "label": "Python 업무 경험 1년", "kind": "required", "quote": "Python 업무 경험 1년 이상이 필요합니다."},
+    {"id": "dashboard", "label": "대시보드 운영", "kind": "preferred", "quote": "대시보드 운영 경험이 있으면 좋습니다."}
+  ]
+}
